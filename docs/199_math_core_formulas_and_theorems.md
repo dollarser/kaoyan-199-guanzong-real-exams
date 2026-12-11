@@ -72,8 +72,8 @@
 - **对称性质**：
   若 $m + n = p + q$，则：
   $$a_m \cdot a_n = a_p \cdot a_q$$
-- **分段等比性质**：
-  $S_n, S_{2n}-S_n, S_{3n}-S_{2n}$ 仍构成等比数列（当 $S_n \neq 0$ 且 $q \neq -1$），新公比为 $q^n$。
+- **分段等比性质**：每 $n$ 项分为一段，前三段的和分别为 $S_n$、$q^n S_n$、$q^{2n} S_n$。只要用作分母的前一段之和不为零，相邻段和之比就是 $q^n$。
+  - 当 $q=-1$ 时，$n$ 为奇数则段和交替变号；$n$ 为偶数则各段和均为零，不能相除。
 
 ---
 
@@ -90,9 +90,9 @@ $$a + b \ge 2\sqrt{ab} \quad \text{或} \quad \frac{a+b}{2} \ge \sqrt{ab}$$
 
 #### 2. 五大高频变形衍生公式
 1. $x + \dfrac{k}{x} \ge 2\sqrt{k} \quad (x > 0, k > 0)$
-2. $ax + \dfrac{b}{x} \ge 2\sqrt{ab} \quad (x > 0)$
-3. $x^2 + \dfrac{k}{x^2} \ge 2\sqrt{k}$
-4. $\dfrac{x^2+a}{x} = x + \dfrac{a}{x} \ge 2\sqrt{a}$（分子分母同除以 $x$ 拆项）
+2. $ax + \dfrac{b}{x} \ge 2\sqrt{ab} \quad (x > 0,\ a,b \ge 0)$，当且仅当 $ax^2=b$ 时取等。
+3. $x^2 + \dfrac{k}{x^2} \ge 2\sqrt{k} \quad (x \ne 0,\ k \ge 0)$。
+4. $\dfrac{x^2+a}{x} = x + \dfrac{a}{x} \ge 2\sqrt{a} \quad (x > 0,\ a \ge 0)$。
 5. 若 $a+b = S$（定值），则乘积 $ab \le \left(\dfrac{a+b}{2}\right)^2 = \dfrac{S^2}{4}$（当 $a=b=\frac{S}{2}$ 时取得最大值）。
 
 ---
@@ -104,9 +104,10 @@ $$a + b \ge 2\sqrt{ab} \quad \text{或} \quad \frac{a+b}{2} \ge \sqrt{ab}$$
 - **联合非负零和定理**：
   若 $|A| + |B| = 0$ 或 $|A| + B^2 = 0$ 或 $|A| + \sqrt{B} = 0$，则必有：$A = 0$ 且 $B = 0$。
 - **绝对值三角不等式（必考高频）**：
-  $$||a| - |b|| \le |a \pm b| \le |a| + |b|$$
-  - **右端取等条件**：$|a+b| = |a| + |b| \iff ab \ge 0$（同号或至少一个为 0）；
-  - **左端取等条件**：$|a-b| = |a| + |b| \iff ab \le 0$（异号或至少一个为 0）。
+  $$\bigl||a| - |b|\bigr| \le |a \pm b| \le |a| + |b|$$
+  - 对 $|a+b|$，左端取等当且仅当 $ab\le 0$，右端取等当且仅当 $ab\ge 0$。
+  - 对 $|a-b|$，左端取等当且仅当 $ab\ge 0$，右端取等当且仅当 $ab\le 0$。
+  - 当 $ab=0$ 时，上下界相同，两端同时取等。
 
 #### 2. 绝对值几何意义与中位数最值定理
 - **几何意义**：$|x - a|$ 表示数轴上动点 $x$ 到定点 $a$ 的距离。
