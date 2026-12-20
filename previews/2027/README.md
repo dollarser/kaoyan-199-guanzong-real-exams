@@ -2,8 +2,8 @@
 
 2027 是招生年度，考试在 2026 年 12 月 19 日上午（北京时间），见[研招网日程](https://yz.chsi.com.cn/yzwb/)。本稿核对于 2026 年 12 月 20 日；尚未以官方原卷、正式答案逐题校对，不能用于正式计分或代替原卷。
 
-- [试卷索引（第 1–57 题）](questions.md)：题意摘要、机构题图和跨页定位；不转存机构全卷，题图可能自带答案。
-- [参考答案与独立解析](answers.md)：53 道客观题有参考判断，两题待核，附两道写作题的分析与立意。
+- [试卷正文（第 1–57 题）](questions.md)：可独立阅读的题干、选项、四组共用材料及三幅重绘图；第 43、44 题保留已知题面并标明缺口。
+- [参考答案与独立解析](answers.md)：53 道客观题有参考判断，两题待核，附逐题推导与排除理由、两道写作题的分析与原创范文。
 
 ## 核对资料与版本差异
 
@@ -22,6 +22,33 @@
 | 44 | 两版符号不一致，按固定替换不能复算。新东方标 B，专业学位网标 A，暂不填写参考答案。 |
 | 48、50、51 | 采用新东方完整选项及节目共题干，独立推得 D、E、A。 |
 | 56、57 | 看题图区分第 56 题的膝关节论证与压力论证；第 57 题保留约 700 字、自拟题要求。不把机构示例或评分建议当成官方标准。 |
+
+## 题图定位
+
+以下是[新东方机构回忆题图](https://kaoyan.xdf.cn/202612/15582104.html)的逐页定位，便于校核原材料与异文。题图常含估分答案，请在做题后再对照；此仓库不转存其全卷。
+
+| 覆盖题号 | 题图 |
+| --- | --- |
+| 1～5 | [配图 01](https://cfiles.xdf.cn/content/image/article/51d7c45b2a564534bf2d1ba7edc36289.png) |
+| 6～9（题干） | [配图 02](https://cfiles.xdf.cn/content/image/article/2b253ecd493c4713826f97a5268de8a0.png) |
+| 9（选项）～13 | [配图 03](https://cfiles.xdf.cn/content/image/article/b7f1d03e72114a42a36766d88c000191.png) |
+| 14～16（题干与前部选项） | [配图 04](https://cfiles.xdf.cn/content/image/article/193d4940a381480aa293a0e7fdded566.png) |
+| 16（后续）～18 | [配图 05](https://cfiles.xdf.cn/content/image/article/b12c603e1fcb4b1da428128e6b81c82f.png) |
+| 19～21（题干） | [配图 06](https://cfiles.xdf.cn/content/image/article/dc1c7bb5162a4cb09d0a94857b826855.png) |
+| 21（后续）～24（开头） | [配图 07](https://cfiles.xdf.cn/content/image/article/3ced3a832f444071986d671c86f2ac22.png) |
+| 24～26 | [配图 08](https://cfiles.xdf.cn/content/image/article/5523e525e36a4ffda5d6d3eea3061d74.png) |
+| 27～29 | [配图 09](https://cfiles.xdf.cn/content/image/article/f24db385f29349fc9c2644b46cec36f9.png) |
+| 30～32 | [配图 10](https://cfiles.xdf.cn/content/image/article/033584674a96458296d5a68aa25e5fff.png) |
+| 33～35（前部） | [配图 11](https://cfiles.xdf.cn/content/image/article/78298debef5c47f482ec1846e62ae4a7.png) |
+| 35（后续）～38（前部） | [配图 12](https://cfiles.xdf.cn/content/image/article/07e6b3604dbd460c86dc6675112f0a37.png) |
+| 38（后续）～40（前部） | [配图 13](https://cfiles.xdf.cn/content/image/article/20e2513edd4d454591bd319cb90a0233.png) |
+| 40（后续）～43（题干） | [配图 14](https://cfiles.xdf.cn/content/image/article/b4cfabe6356241069fc07499ac243e66.png) |
+| 43（方阵）～46（前部） | [配图 15](https://cfiles.xdf.cn/content/image/article/28a92b09831a48739e50518eb3a41ddb.png) |
+| 46（后续）～49（前部） | [配图 16](https://cfiles.xdf.cn/content/image/article/4239915b0c1447bf8e000068a675c39a.png) |
+| 49（后续）～52（前部） | [配图 17](https://cfiles.xdf.cn/content/image/article/155374fc7b0a4d6a96634cdab4e8bae4.png) |
+| 52（后续）～55（前部） | [配图 18](https://cfiles.xdf.cn/content/image/article/322202bdbbdc43fd8c37c7a63927ca47.png) |
+| 55（后续）与 56 | [配图 19](https://cfiles.xdf.cn/content/image/article/9a31fdc5d4e242f68d381671355e2dde.png) |
+| 57 | [配图 20](https://cfiles.xdf.cn/content/image/article/94bec68a1ec2438eadc9e59fe0f655b1.png) |
 
 ## 与主库的边界
 
